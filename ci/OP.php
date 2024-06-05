@@ -102,15 +102,16 @@ $result = OP()->ConvertAlias( dirname(__DIR__) ) . '/';
 $ci->Set('MetaRoot', $result, $args);
 
 //	ParseURL
-$args   = '//localhost/index.html?1';
+$args   = 'https://example.com/foo/bar/index.html?foo=bar';
 $result = [
-	'scheme' =>  null,
-	'host'   => 'localhost',
+	'scheme' => 'https',
+	'host'   => 'example.com',
 	'port'   =>  null,
-	'path'   => '/index.html',
+	'path'   => '/foo/bar/index.html',
+	'dir'    => '/foo/bar/',
 	'file'   => 'index.html',
 	'ext'    => 'html',
-	'query'  => '1',
+	'query'  => 'foo=bar',
 ];
 $ci->Set('ParseURL', $result, $args);
 

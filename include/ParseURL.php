@@ -14,8 +14,8 @@ declare(strict_types=1);
 //	...
 namespace OP;
 
-//	...
-foreach(['scheme','host','port','path','file','ext','query'] as $key){
+//	Determines the order of the array keys.
+foreach(['scheme','host','port','path','dir','file','ext','query'] as $key){
 	$parsed[$key] = null;
 }
 
@@ -31,10 +31,15 @@ $len = $path ? strlen($path): 0;
 //	...
 if( $len and $path[$len-1] !== '/' ){
 	//	...
+	$dir  =  dirname($parsed['path']);
 	$file = basename($parsed['path']);
+	if( $dir !== '/' ){
+		$dir .=  '/';
+	}
 	//	...
 	if( $pos = strrpos($file, '.') ){
 		$ext = substr( $file, $pos+1 );
+		$parsed['dir']  = $dir;
 		$parsed['file'] = $file;
 		$parsed['ext']  = $ext;
 	}
