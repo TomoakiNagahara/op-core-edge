@@ -33,16 +33,25 @@ if( $len and $path[$len-1] !== '/' ){
 	//	...
 	$dir  =  dirname($parsed['path']);
 	$file = basename($parsed['path']);
+	$ext  = null;
+
+	//	...
 	if( $dir !== '/' ){
 		$dir .=  '/';
 	}
+
 	//	...
 	if( $pos = strrpos($file, '.') ){
 		$ext = substr( $file, $pos+1 );
-		$parsed['dir']  = $dir;
-		$parsed['file'] = $file;
-		$parsed['ext']  = $ext;
+	}else{
+		$dir .= $file . '/';
+		$file = null;
 	}
+
+	//	...
+	$parsed['dir']  = $dir;
+	$parsed['file'] = $file;
+	$parsed['ext']  = $ext;
 }
 
 //	...
