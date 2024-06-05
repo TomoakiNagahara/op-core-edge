@@ -20,6 +20,20 @@ foreach(['scheme','host','port','path','dir','file','ext','query'] as $key){
 }
 
 /* @var $url string */
+
+//	Check domain name
+if( strpos($url, '://') ){
+	//	Had scheme
+}else if( strpos($url, '//') === 0 ){
+	//	Scheme less
+}else if( strpos($url, '/') === 0 ){
+	//	Empty domain name
+}else{
+	//	Add scheme less
+	$url = '//'.$url;
+}
+
+//	PHP parse_url function.
 $parsed = array_merge($parsed, parse_url($url));
 
 //	...

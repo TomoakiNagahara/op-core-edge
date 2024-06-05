@@ -101,16 +101,74 @@ $args   = 'core';
 $result = OP()->ConvertAlias( dirname(__DIR__) ) . '/';
 $ci->Set('MetaRoot', $result, $args);
 
-//	ParseURL
-$args   = 'https://example.com/foo/bar/index.html?foo=bar';
+//	ParseURL - Full
+$args   = 'https://username:password@localhost/foo/bar/index.html?foo=bar';
 $result = [
 	'scheme' => 'https',
-	'host'   => 'example.com',
+	'host'   => 'localhost',
 	'port'   =>  null,
 	'path'   => '/foo/bar/index.html',
 	'dir'    => '/foo/bar/',
 	'file'   => 'index.html',
 	'ext'    => 'html',
+	'query'  => 'foo=bar',
+	'user'   => 'username',
+	'pass'   => 'password',
+];
+$ci->Set('ParseURL', $result, $args);
+
+//	ParseURL - Empty file name
+$args   = 'https://localhost/foo/bar?foo=bar';
+$result = [
+	'scheme' => 'https',
+	'host'   => 'localhost',
+	'port'   =>  null,
+	'path'   => '/foo/bar',
+	'dir'    => '/foo/bar/',
+	'file'   =>  null,
+	'ext'    =>  null,
+	'query'  => 'foo=bar',
+];
+$ci->Set('ParseURL', $result, $args);
+
+//	ParseURL - Scheme less
+$args   = '//localhost/index.html';
+$result = [
+	'scheme' =>  null,
+	'host'   => 'localhost',
+	'port'   =>  null,
+	'path'   => '/index.html',
+	'dir'    => '/',
+	'file'   => 'index.html',
+	'ext'    => 'html',
+	'query'  =>  null,
+];
+$ci->Set('ParseURL', $result, $args);
+
+//	ParseURL - Empty scheme
+$args   = 'localhost/index.html';
+$result = [
+	'scheme' =>  null,
+	'host'   => 'localhost',
+	'port'   =>  null,
+	'path'   => '/index.html',
+	'dir'    => '/',
+	'file'   => 'index.html',
+	'ext'    => 'html',
+	'query'  =>  null,
+];
+$ci->Set('ParseURL', $result, $args);
+
+//	ParseURL - Empty domain name
+$args   = '/foo/bar?foo=bar';
+$result = [
+	'scheme' =>  null,
+	'host'   =>  null,
+	'port'   =>  null,
+	'path'   => '/foo/bar',
+	'dir'    => '/foo/bar/',
+	'file'   =>  null,
+	'ext'    =>  null,
 	'query'  => 'foo=bar',
 ];
 $ci->Set('ParseURL', $result, $args);
