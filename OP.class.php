@@ -323,7 +323,7 @@ trait OP_OBJECT
 		}
 
 		//	...
-		return Unit::Singleton('Form');
+		return self::Unit('Form');
 	}
 } // OP_OBJECT
 
