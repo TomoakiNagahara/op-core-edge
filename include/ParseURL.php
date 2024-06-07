@@ -21,6 +21,11 @@ foreach(['scheme','host','port','path','dir','file','ext','query'] as $key){
 
 /* @var $url string */
 
+//	...
+if( empty($url) ){
+	return $parsed;
+}
+
 //	Check domain name
 if( strpos($url, '://') ){
 	//	Had scheme
