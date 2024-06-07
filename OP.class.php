@@ -275,7 +275,7 @@ trait OP_OBJECT
 	 */
 	static function & App()
 	{
-		return Unit::Singleton('App');
+		return self::Unit('App');
 	}
 
 	/** WebPack
