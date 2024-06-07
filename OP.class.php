@@ -293,7 +293,7 @@ trait OP_OBJECT
 	 */
 	static function & WebPack() : IF_WEBPACK
 	{
-		return Unit::Singleton('WebPack');
+		return self::Unit('WebPack');
 	}
 
 	/** Form unit already instantiated return.
