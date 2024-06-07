@@ -108,7 +108,7 @@ $args   = 'etc:/?foo=bar';
 $result = '/etc/?foo=bar';
 $ci->Set('Decode', $result, $args);
 
-//	Decode - Does not exists
+//	Decode - Does not exists --> Can convert does not exist file path.
 $args   = 'etc:/foo/bar';
 $result = '/etc/foo/bar';
 $ci->Set('Decode', $result, $args);
