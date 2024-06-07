@@ -36,6 +36,7 @@ function GetMimeFromExtension(string $ext):string
 			break;
 		case 'php':
 		case 'html':
+		case 'phtml':
 			$mime = 'text/html';
 			break;
 		//	images
