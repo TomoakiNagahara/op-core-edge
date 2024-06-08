@@ -83,6 +83,12 @@ $args   = 'not:/';
 $result = false;
 $ci->Set('Encode', $result, $args);
 
+//	Encode - Current directory
+$method = 'Encode';
+$args   = './README.md';
+$result =  false;
+$ci->Set($method, $result, $args);
+
 //	Decode
 $args   = 'etc://';
 $result = '/etc/';
@@ -90,7 +96,7 @@ $ci->Set('Decode', $result, $args);
 
 //	Decode - Current directory
 $args   = './README.md';
-$result = substr(__DIR__, 0, -2).$args;
+$result = "Exception: Meta label not found. ({$args})";
 $ci->Set('Decode', $result, $args);
 
 //	Decode - Upper directory

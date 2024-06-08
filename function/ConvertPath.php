@@ -70,8 +70,11 @@ function ConvertPath(string $path, bool $throw_exception=true, $file_exists=true
 		}
 
 	}else{
+		/*
 		//	Add current directory.
 		$path = getcwd() . '/' . $path;
+		*/
+		throw new \Exception("Meta label not found. ({$path})");
 	};
 
 	// Check if file exists.
