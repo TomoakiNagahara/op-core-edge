@@ -460,13 +460,10 @@ trait OP_FUNCTION
 	/** Set / Get meta root path.
 	 *
 	 * <pre>
-	 * //  Set meta root path.
-	 * OP::RootPath('foo', __DIR__.'/foo/');
-	 *
-	 * //  Get meta root path.
-	 * $path = OP::RootPath('foo');
+	 * OP()->MetaPath()->Set('label', __DIR__)
 	 * </pre>
 	 *
+	 * @deprecated 2024-06-08 OP()->MetaPath()->Set('label', __DIR__)
 	 * @created    2022-10-10
 	 * @param      string     $meta_label
 	 * @return     string     $full_path
