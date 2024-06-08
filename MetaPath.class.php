@@ -35,6 +35,10 @@ class MetaPath
 
 	/** Set meta root path.
 	 *
+	 * <pre>
+	 * OP()->MetaPath()->Set('meta_label', __DIR__);
+	 * </pre>
+	 *
 	 * @created   2022-06-11
 	 * @param     string     $meta
 	 * @param     string     $path
@@ -46,6 +50,10 @@ class MetaPath
 	}
 
 	/** Get path by meta label.
+	 *
+	 * <pre>
+	 * OP()->MetaPath()->Get('meta_label');
+	 * </pre>
 	 *
 	 * @created   2022-06-11
 	 * @param     string     $meta
