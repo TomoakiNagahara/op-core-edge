@@ -106,7 +106,7 @@ $ci->Set('Decode', $result, $args);
 
 //	Decode - Relative by current directory.
 $args   = 'not_exist.php';
-$result = 'Exception: Meta label not found. (not_exist.php)';
+$result = "Exception: Meta label not found. ({$args})";
 $ci->Set('Decode', $result, $args);
 
 //	Decode - has query string
