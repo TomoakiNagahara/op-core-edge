@@ -39,7 +39,9 @@ if( strpos($url, '://') ){
 }
 
 //	PHP parse_url function.
-$parsed = array_merge($parsed, parse_url($url));
+if( $temp   = parse_url($url) ){
+	$parsed = array_merge($parsed, $temp);
+}
 
 //	...
 $path = $parsed['path'] ?? '';
