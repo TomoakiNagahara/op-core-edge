@@ -155,4 +155,81 @@ trait OP_UNIT_MAPPER
 	{
 		return self::_Map(__FUNCTION__);
 	}
+
+	/** Router
+	 *
+	 * @created    2024-06-08
+	 * @return     IF_ROUTER
+	 */
+	static function & Router() : IF_ROUTER
+	{
+		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
+		return self::Instantiated($name);
+	}
+
+	/** Layout
+	 *
+	 * @created    2024-06-08
+	 * @return     IF_LAYOUT
+	 */
+	static function & Layout() : IF_LAYOUT
+	{
+		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
+		return self::Instantiated($name);
+	}
+
+	/** WebPack
+	 *
+	 * @created    2024-06-08
+	 * @return     IF_WEBPACK
+	 */
+	static function & WebPack() : IF_WEBPACK
+	{
+		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
+		return self::Instantiated($name);
+	}
+
+	/** Form
+	 *
+	 * @created    2024-06-08
+	 * @return     IF_FORM
+	 */
+	static function & Form() : IF_FORM
+	{
+		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
+		return self::Instantiated($name);
+	}
+
+	/** Validate
+	 *
+	 * @created    2024-06-08
+	 * @return     IF_VALIDATE
+	 */
+	static function & Validate() : IF_VALIDATE
+	{
+		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
+		return self::Instantiated($name);
+	}
+
+	/** Database
+	 *
+	 * @created    2024-06-08
+	 * @return     IF_DATABASE
+	 */
+	static function & Database() : IF_DATABASE
+	{
+		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
+		return self::Instantiated($name);
+	}
+
+	/** ORM
+	 *
+	 * @created    2024-06-08
+	 * @return     IF_ORM
+	 */
+	static function & ORM() : IF_ORM
+	{
+		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
+		return self::Instantiated($name);
+	}
 }
