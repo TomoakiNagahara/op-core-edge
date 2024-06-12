@@ -8,6 +8,12 @@
  * @copyright Tomoaki Nagahara All right reserved.
  */
 
+/** namespace
+ *
+ * @created    2024-06-12
+ */
+namespace OP;
+
 /** IF_ORM
  *
  * @created   2018-06-29
