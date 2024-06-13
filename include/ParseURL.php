@@ -57,6 +57,9 @@ $len = $path ? strlen($path): 0;
 //	...
 if( $len and $path[$len-1] !== '/' ){
 	//	...
+	$parsed['path'] = str_replace('//', '/', $parsed['path']);
+
+	//	...
 	$dir  =  dirname($parsed['path']);
 	$file = basename($parsed['path']);
 	$ext  = null;
