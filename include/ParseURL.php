@@ -47,6 +47,11 @@ if( $temp   = parse_url($url) ){
 $path = $parsed['path'] ?? '';
 
 //	...
+if( $parsed['query'] ){
+	$parsed['query'] = '?' . ltrim($parsed['query'], '?');
+}
+
+//	...
 $len = $path ? strlen($path): 0;
 
 //	...

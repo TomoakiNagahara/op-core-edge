@@ -111,7 +111,7 @@ $result = [
 	'dir'    => '/foo/bar/',
 	'file'   => 'index.html',
 	'ext'    => 'html',
-	'query'  => 'foo=bar',
+	'query'  => '?foo=bar',
 	'user'   => 'username',
 	'pass'   => 'password',
 ];
@@ -127,7 +127,7 @@ $result = [
 	'dir'    => '/foo/bar/',
 	'file'   =>  null,
 	'ext'    =>  null,
-	'query'  => 'foo=bar',
+	'query'  => '?foo=bar',
 ];
 $ci->Set('ParseURL', $result, $args);
 
@@ -169,7 +169,7 @@ $result = [
 	'dir'    => '/foo/bar/',
 	'file'   =>  null,
 	'ext'    =>  null,
-	'query'  => 'foo=bar',
+	'query'  => '?foo=bar',
 ];
 $ci->Set('ParseURL', $result, $args);
 
