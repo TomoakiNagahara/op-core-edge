@@ -65,16 +65,14 @@ if( $len and $path[$len-1] !== '/' ){
 	$ext  = null;
 
 	//	...
-	if( $dir !== '/' ){
-		$dir .=  '/';
-	}
-
-	//	...
 	if( $pos = strrpos($file, '.') ){
+		//	is file.
+		$dir = rtrim($dir, '/').'/';
 		$ext = substr( $file, $pos+1 );
 	}else{
-		$dir .= $file . '/';
-		$file = null;
+		//	is not file.
+		$dir = null;
+		$file= null;
 	}
 
 	//	...
