@@ -389,7 +389,7 @@ class Env
 
 				/*
 				//	...
-				if( $charset = self::Charset()){
+				if((strpos($header, 'text') === 0) and $charset = self::Charset()){
 					$header .= "; charset={$charset}";
 				}
 				*/
