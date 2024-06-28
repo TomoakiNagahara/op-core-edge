@@ -49,12 +49,14 @@ require(__DIR__.'/function/CompressPath.php');
  * @param  string $charset
  * @return string $var
  */
-function Decode($value, $charset=null)
+function Decode($value, $charset='utf-8')
 {
+	/*
 	//	...
 	if(!$charset ){
 		$charset = Env::Charset();
 	}
+	*/
 
 	//	...
 	switch( gettype($value) ){
