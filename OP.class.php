@@ -74,11 +74,7 @@ trait OP_OBJECT
 	/** Template is the closure method.
 	 *
 	 * <pre>
-	 * //  Passed path is execute core Template function.
-	 * OP::Template($path);
-	 *
-	 * //  No argument is return the Unit of Template.
-	 * OP::Template()->Get($path);
+	 * OP::Template('index.phtml',['foo'=>'bar']);
 	 * </pre>
 	 *
 	 * @created   2022-10-04
