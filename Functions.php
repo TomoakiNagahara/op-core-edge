@@ -88,12 +88,12 @@ function Decode($value, $charset='utf-8')
  *
  * This function is convert to fixed length unique string from long or short strings.
  *
- * @param   null|integer|float|string|array|object $var
+ * @param   mixed    $var
  * @param   integer  $length
  * @param   string   $salt
  * @return  string   $hash
  */
-function Hasha1($var, $length=8, $salt=null)
+function Hasha1($var, $length=12, $salt=null)
 {
 	//	Can overwrite salt.
 	if( $salt === null ){
