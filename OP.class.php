@@ -164,7 +164,7 @@ trait OP_OBJECT
 	static function MetaPath(?string $path=null, ?bool $url=null)
 	{
 		//	...
-		static $_meta_path;
+		static $_MetaPath;
 
 		//	...
 		if( $path ){
@@ -202,12 +202,12 @@ trait OP_OBJECT
 		}
 
 		//	...
-		if(!$_meta_path ){
-			$_meta_path = new MetaPath();
+		if(!$_MetaPath ){
+			$_MetaPath = new MetaPath();
 		}
 
 		//	...
-		return $_meta_path;
+		return $_MetaPath;
 	}
 
 	/** Config
