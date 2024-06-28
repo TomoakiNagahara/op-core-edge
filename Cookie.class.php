@@ -60,7 +60,7 @@ class Cookie
 		}
 
 		//	...
-		$key = Hasha1($key);
+		$key = Hasha1($key, 16);
 
 		//	...
 		return isset($_COOKIE[$key]) ? unserialize( Encrypt::Dec($_COOKIE[$key]) ): $default;
@@ -98,7 +98,7 @@ class Cookie
 		}
 
 		//	...
-		$key = Hasha1($key);
+		$key = Hasha1($key, 16);
 
 		/** Separate from ICE AGE time.
 		 *  Because expire time is calculate by local browser.
