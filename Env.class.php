@@ -96,7 +96,7 @@ class Env
 	 *
 	 * @return boolean
 	 */
-	static function isHttp()
+	static function isHttp():bool
 	{
 		/*
 		return isset($_SERVER['REDIRECT_STATUS']);
@@ -106,7 +106,7 @@ class Env
 		return isset($_SERVER['SERVER_NAME']);
 	}
 
-	/** Is HTTPs protocol.
+	/** Is secure HTTPs protocol.
 	 *
 	 * @return boolean
 	 */
