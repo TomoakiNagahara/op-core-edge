@@ -35,6 +35,13 @@ function CompressPath($path)
 	}
 	 */
 
+	/*
+	//	Current directory specify.
+	if( $path[0] === '.' and $path[1] === '/' ){
+		$path = getcwd() . substr($path, 1);
+	}
+	*/
+
 	//	...
 	if( is_dir($path) ){
 		$path = rtrim($path, '/').'/';
