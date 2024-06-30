@@ -42,5 +42,5 @@ function & Unit(string $name):IF_UNIT
 	*/
 
 	//	...
-	return OP::Unit($name);
+	return Unit::Instantiated($name);
 }
