@@ -107,4 +107,10 @@ $result = 'OP\UNIT\App';
 $ci->Set($method, $result, $args);
 
 //	...
+$method = 'Instantiated';
+$args   = 'App';
+$result = 'OP\UNIT\App';
+$ci->Set($method, $result, $args);
+
+//	...
 return $ci->Get();
