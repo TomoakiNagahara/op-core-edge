@@ -155,7 +155,7 @@ $ci->Set('MIME', $result, $args);
 //	...
 $method = 'App';
 $result = 'OP\UNIT\App';
-$args   =  null;
+$args   = 'App';
 $ci->Set($method, $result, $args);
 
 //	...
