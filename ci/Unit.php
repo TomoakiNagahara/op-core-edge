@@ -24,6 +24,9 @@ $ci = OP()->Unit()->CI()->Config();
 //	...
 require(__DIR__.'/Unit_Mapper.php');
 
+//	...
+require(__DIR__.'/Unit_Mapper.php');
+
 //	Instantiate
 $args   = 'Dump';
 $result = 'OP\UNIT\Dump';
