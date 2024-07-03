@@ -31,7 +31,7 @@ interface IF_API
 	/** Register for admin information.
 	 *
 	 * <pre>
-	 * OP()->Api()->Admin('endpoint', __FILE__);
+	 * OP()->Unit()->Api()->Admin('endpoint', __FILE__);
 	 * </pre>
 	 *
 	 * @created    2024-02-09
@@ -41,7 +41,7 @@ interface IF_API
 	/** Register error message for end user.
 	 *
 	 * <pre>
-	 * OP()->Api()->Error("This is error message.");
+	 * OP()->Unit()->Api()->Error("This is error message.");
 	 * </pre>
 	 *
 	 * @created    2024-02-09
@@ -51,7 +51,7 @@ interface IF_API
 	/** Register result.
 	 *
 	 * <pre>
-	 * OP()->Api()->Result(['color'=>'blue']);
+	 * OP()->Unit()->Api()->Result(['color'=>'blue']);
 	 * </pre>
 	 *
 	 * @created    2024-02-09
@@ -61,7 +61,7 @@ interface IF_API
 	/** Output JSON.
 	 *
 	 * <pre>
-	 * OP()->Api()->Out();
+	 * OP()->Unit()->Api()->Out();
 	 * </pre>
 	 *
 	 * @created    2024-02-09
