@@ -61,5 +61,11 @@ $args   = __FILE__;
 $result = 'core:/ci/DebugBacktrace.php';
 $ci->Set($method, $result, $args);
 
+//	...
+$method = '_is_admin';
+$args   =  null;
+$result =  null;
+$ci->Set($method, $result, $args);
+
 //  ...
 return $ci->Get();
