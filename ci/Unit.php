@@ -98,4 +98,10 @@ foreach( $unit as $class ){
 }
 
 //	...
+$method = 'Instantiated';
+$args   = 'App';
+$result = 'OP\UNIT\App';
+$ci->Set($method, $result, $args);
+
+//	...
 return $ci->Get();
