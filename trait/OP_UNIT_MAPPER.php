@@ -156,6 +156,17 @@ trait OP_UNIT_MAPPER
 		return self::_Map(__FUNCTION__);
 	}
 
+	/** Api
+	 *
+	 * @created    2024-06-30
+	 * @return     IF_API
+	 */
+	static function & Api() : IF_API
+	{
+		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
+		return self::Instantiated($name);
+	}
+
 	/** Router
 	 *
 	 * @created    2024-06-08
