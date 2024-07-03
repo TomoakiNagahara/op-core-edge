@@ -21,6 +21,9 @@ namespace OP;
 /* @var $ci \OP\UNIT\CI\CI_Config */
 $ci = OP()->Unit()->CI()->Config();
 
+//	...
+require(__DIR__.'/Unit_Mapper.php');
+
 //	Instantiate
 $args   = 'Dump';
 $result = 'OP\UNIT\Dump';
