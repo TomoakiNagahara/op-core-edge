@@ -23,9 +23,5 @@ namespace OP;
  */
 interface IF_VALIDATE
 {
-	/** Automatically
-	 *
-	 * @created    2024-06-12
-	 */
-	public function Auto();
+
 }
