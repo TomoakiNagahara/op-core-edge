@@ -412,7 +412,7 @@ trait OP_FUNCTION
 	 * This method that I thought of seems to be called the singleton pattern in the world.
 	 *
 	 * <pre>
-	 * $unit= OP()->Unit('unit_name');
+	 * OP()->Unit()->UnitName()->MethodName();
 	 * </pre>
 	 *
 	 * @created   2022-10-07
