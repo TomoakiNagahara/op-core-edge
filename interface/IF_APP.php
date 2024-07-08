@@ -24,5 +24,9 @@ namespace OP;
  */
 interface IF_APP
 {
-
+	/** Output content.
+	 *
+	 * @created    2024-07-09
+	 */
+	public function Content();
 }
