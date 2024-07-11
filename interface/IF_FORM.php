@@ -56,49 +56,49 @@ interface IF_FORM
 	 * @created   2018-04-20
 	 * @param     string    $name
 	 */
-	public function Label($name);
+	public function Label(string $input_name);
 
 	/** Display input tag.
 	 *
 	 * @created   2018-04-20
 	 * @param     string    $name
 	 */
-	public function Input($name);
+	public function Input(string $input_name);
 
 	/** Display submitted value.
 	 *
 	 * @created   2018-04-20
 	 * @param     string    $name
 	 */
-	public function Value($name);
+	public function Value(string $input_name);
 
 	/** Display error message.
 	 *
 	 * @created   2018-04-20
 	 * @param     string    $name
 	 */
-	public function Error($name);
+	public function Error(string $input_name);
 
 	/** Clear input value.
 	 *
 	 * @created   2019-03-08
 	 * @param     string    $input_name
 	 */
-	public function Clear($input_name='');
+	public function Clear(string $input_name='');
 
 	/** Overwrite input attributes.
 	 *
 	 * @created   2018-06-29
 	 * @param     array     $input
 	 */
-	public function SetInput($input);
+	public function SetInput(string $input_name, array $input);
 
 	/** Overwrite input options.
 	 *
 	 * @created   2018-06-29
 	 * @param     array     $option
 	 */
-	public function SetOption($input_name, $option);
+	public function SetOption(string $input_name, array $option);
 
 	/** Get submitted value.
 	 *
@@ -106,7 +106,7 @@ interface IF_FORM
 	 * @param     string       $name
 	 * @param     string|array $value
 	 */
-	public function GetValue($input_name);
+	public function GetValue(string $input_name);
 
 	/** Validate input value.
 	 *
@@ -114,7 +114,7 @@ interface IF_FORM
 	 * @param     string    $input_name
 	 * @return    array     $validate
 	 */
-	public function Validate($input_name='');
+	public function Validate(string $input_name='');
 
 	/** Is validation result.
 	 *
@@ -126,5 +126,5 @@ interface IF_FORM
 	 * @created   2019-03-15
 	 * @return   null|boolean
 	 */
-	public function isValidate();
+	public function isValidate() : bool;
 }
