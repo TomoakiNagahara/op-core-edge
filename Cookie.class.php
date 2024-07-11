@@ -51,9 +51,12 @@ class Cookie
 			return;
 		}
 
+		//	...
+		$app_id  = Env::AppID();
+
 		//	Cache feature
-		if( isset( $_SESSION[_OP_NAME_SPACE_]['CORE']['COOKIE'][$key] ) ){
-			return $_SESSION[_OP_NAME_SPACE_]['CORE']['COOKIE'][$key];
+		if( isset( $_SESSION[_OP_NAME_SPACE_]['CORE']['COOKIE'][$app_id][$key] ) ){
+			return $_SESSION[_OP_NAME_SPACE_]['CORE']['COOKIE'][$app_id][$key];
 		}
 
 		//	...
@@ -79,8 +82,11 @@ class Cookie
 			return;
 		}
 
+		//	...
+		$app_id  = Env::AppID();
+
 		//	Cache feature
-		$_SESSION[_OP_NAME_SPACE_]['CORE']['COOKIE'][$key] = $val;
+		$_SESSION[_OP_NAME_SPACE_]['CORE']['COOKIE'][$app_id][$key] = $val;
 
 		//	...
 		$file = $line = null;
