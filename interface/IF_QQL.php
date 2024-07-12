@@ -28,12 +28,97 @@ namespace OP;
  */
 interface IF_QQL
 {
-	/** Parse to QQL from serial string.
+	/** Insert or Update
 	 *
-	 * @created   2018-06-29
-	 * @param     string    $string
-	 * @param     string    $options
-	 * @return    array     $config
+	 * <pre>
+	 * //  Always single record insert.
+	 * $ai = QQL::Set('t_user', ['name'=>$name, 'email'=>$email]);
+	 *
+	 * //  Update if passed "where". Default limit 1.
+	 * $count = QQL::Set('t_user', ['email'=>$email], ['name'=>$name]);
+	 *
+	 * //  Update all is limit -1.
+	 * $count = QQL::Set('t_user', ['available'=>false], ['country'=>'jp'], ['limit'=>-1]);
+	 * </pre>
+	 *
+	 * @created    2024-07-12
+	 * @param      string     $qql
+	 * @param      array      $set
+	 * @param      array      $where
+	 * @param      array      $option
+	 * @return     int        $ai or $count
 	 */
-	static public function Parse($string, $options);
+	static public function Set(string $qql, array $set, array $where=[], array $option=[]) : int;
+
+	/** Select
+	 *
+	 * <pre>
+	 * //  Simple select. "ai" is auto increment id. QQL is default limit 1.
+	 * $record = QQL::Get(" t_user.ai = $ai ");
+	 *
+	 * //  Not equal
+	 * $record = QQL::Get(" t_user.ai != $ai ");
+	 *
+	 * //  Great equal then
+	 * $record = QQL::Get(" t_user.ai >= $ai ");
+	 *
+	 * //  Select fields
+	 * $record = QQL::Get(" name, email <- t_user.ai = $ai ");
+	 *
+	 * //  Get max value
+	 * $record = QQL::Get(" max(ai) as max <- t_user.ai ");
+	 *
+	 * //  Table LEFT JOIN
+	 * $record = QQL::Get(" t_user.ai + t_user_detail.ai = $ai ");
+	 *
+	 * //  Table RIGHT JOIN
+	 * $record = QQL::Get(" t_user.ai +> t_user_detail.ai = $ai ");
+	 *
+	 * //  Table INNER JOIN
+	 * $record = QQL::Get(" t_user.ai >+< t_user_detail.ai = $ai ");
+	 *
+	 * //  Table OUTER JOIN
+	 * $record = QQL::Get(" t_user.ai <+> t_user_detail.ai = $ai ");
+	 *
+	 * //  Table JOIN is always LEFT JOIN
+	 * $record = QQL::Get(" *, t_user_payment.ai as id <- t_user_payment.user + t_user.ai = $ai ");
+	 *
+	 * //  Use "WHERE" ai = 1
+	 * //  SELECT * FROM t_user WHERE ai = 1
+	 * $records = QQL::Get(" t_user ", ['ai'=>1]);
+	 *
+	 * //  Use "WHERE" ai != 1
+	 * //  SELECT * FROM t_user WHERE ai != '1'
+	 * $records = QQL::Get(" t_user ", ['ai'=>'!= 1']);
+	 *
+	 * //  Use "WHERE" ai >= 1
+	 * //  SELECT * FROM t_user WHERE ai >= '1'
+	 * $records = QQL::Get(" t_user ", ['ai'=>'>= 1']);
+	 *
+	 * //  Search Apple users
+	 * //  SELECT * FROM t_user WHERE sp = 'ios' OR pc = 'mac'
+	 * $records = QQL::Get(" t_user ", ['or'=>['sp'=>'ios','pc'=>'mac']], ['limit'=>-1]);
+	 *
+	 * //  Group
+	 * //  SELECT count(*) FROM t_user GROUP BY country
+	 * $records = QQL::Get(" count(*) <- t_user ", [], ['group'=>'country']);
+	 *
+	 * //  Pager
+	 * //  SELECT * FROM t_user LIMIT 10 OFFSET 10
+	 * $records = QQL::Get(" t_user ", [], ['limit'=>10, 'offset'=>10]);
+	 *
+	 * //  Native Pager
+	 * //  SELECT * FROM t_user LIMIT 10 OFFSET 0
+	 * $records = QQL::Get(" t_user ", [], ['limit'=>10, 'page'=>0]);
+	 * //  SELECT * FROM t_user LIMIT 10 OFFSET 10
+	 * $records = QQL::Get(" t_user ", [], ['limit'=>10, 'page'=>1]);
+	 * </pre>
+	 *
+	 * @created    2024-07-12
+	 * @param      string     $qql
+	 * @param      array      $where
+	 * @param      array      $option
+	 * @return     array      $record
+	 */
+	static public function Get(string $qql, array $where=[], array $option=[]) : array;
 }
