@@ -30,6 +30,21 @@ namespace OP;
  */
 interface IF_QQL
 {
+	/** Open database resource.
+	 *
+	 * @created    2024-07-13
+	 * @param      string     $dsn
+	 * @return     string     $label
+	 */
+	static public function Open(string $dsn='') : string;
+
+	/** Open database resource.
+	 *
+	 * @created    2024-07-13
+	 * @param      string     $label
+	 */
+	static public function Close(string $label='');
+
 	/** Insert or Update
 	 *
 	 * <pre>
@@ -99,7 +114,7 @@ interface IF_QQL
 	 *
 	 * //  Search Apple users
 	 * //  SELECT * FROM t_user WHERE sp = 'ios' OR pc = 'mac'
-	 * $records = QQL::Get(" t_user ", ['or'=>['sp'=>'ios','pc'=>'mac']], ['limit'=>-1]);
+	 * $records = QQL::Get(" t_user ", [], ['or'=>['sp'=>'ios','pc'=>'mac']]);
 	 *
 	 * //  Group
 	 * //  SELECT count(*) FROM t_user GROUP BY country
@@ -123,4 +138,11 @@ interface IF_QQL
 	 * @return     array      $record
 	 */
 	static public function Get(string $qql, array $where=[], array $option=[]) : array;
+
+	/** Return error.
+	 *
+	 * @created    2024-07-12
+	 * @return     string
+	 */
+	static public function Error() : string;
 }
