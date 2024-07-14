@@ -85,4 +85,11 @@ interface IF_UNIT_MAPPER
 	 * @return     IF_ORM
 	 */
 	static function & ORM() : IF_ORM;
+
+	/** QQL
+	 *
+	 * @created    2024-07-13
+	 * @return     IF_QQL
+	 */
+	static function & QQL() : IF_QQL;
 }
