@@ -137,7 +137,7 @@ interface IF_QQL
 	 * @param      array      $option
 	 * @return     array      $record
 	 */
-	static public function Get(string $qql, array $where=[], array $option=[]) : array;
+	static public function Get(string $qql, array $where=[], array $option=[]);
 
 	/** Return error.
 	 *
