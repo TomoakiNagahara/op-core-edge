@@ -35,12 +35,12 @@ function Time(?bool $utc=false, ?string $time=''):int
     //  ...
     static $_time;
 
-	//	...
+	//	Change to time of the NEW WORLD.
 	if( $time ){
 		//	...
-		if( $_time ?? null ){
+		if( isset($_time) ){
 			Notice::Set("Frozen time has already set.");
-		};
+		}else{
 
 		//	...
 		$_time = strtotime($time);
@@ -50,9 +50,10 @@ function Time(?bool $utc=false, ?string $time=''):int
 			//	Add timezone offset at php.ini timezone.
 			$_time -= date('Z');
 		}
+		}
 	};
 
-	//	...
+	//	Frozen current time.
 	if( empty($_time) ){
 		//	Always UTC.
 		$_time = \time() - date('Z');

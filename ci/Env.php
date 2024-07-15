@@ -131,7 +131,7 @@ if( _OP_APP_BRANCH_ < 2025 ){
 	$time      = strtotime($timestamp);
 	$result    = $time;
 }else{
-	$result = 'Notice: Frozen time has already set.';
+	$result    = 'Notice: Frozen time has already set.';
 }
 $args      = [
 	false,      // timezone support.
@@ -141,7 +141,7 @@ $ci->Set('Time', $result, $args);
 
 //	Timestamp - Ice Age
 $args   = null;
-$result = $timestamp;
+$result = '2024-01-01 23:46:00';
 $ci->Set('Timestamp', $result, $args);
 
 /*
