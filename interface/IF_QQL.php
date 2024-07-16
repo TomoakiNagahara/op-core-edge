@@ -65,7 +65,7 @@ interface IF_QQL
 	 * @param      array      $option
 	 * @return     int        $ai or $count
 	 */
-	static public function Set(string $qql, array $set, array $where=[], array $option=[]) : int;
+	static public function Set(string $qql, array $set, array $where=[], array $option=[]);
 
 	/** Select
 	 *
