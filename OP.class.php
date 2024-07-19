@@ -287,8 +287,14 @@ trait OP_OBJECT
 	 * @deprecated 2024-08-07
 	 * @return IF_WEBPACK
 	 */
-	static function & WebPack() : IF_WEBPACK
+	static function & WebPack(?string $file='') : IF_WEBPACK
 	{
+		//	...
+		if( $file ){
+			self::Unit('WebPack')->Auto($file);
+		}
+
+		//	...
 		return self::Unit('WebPack');
 	}
 
