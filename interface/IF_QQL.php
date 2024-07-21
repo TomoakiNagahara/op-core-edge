@@ -94,11 +94,14 @@ interface IF_QQL
 	 * //  Table INNER JOIN
 	 * $record = QQL::Get(" t_user.ai >+< t_user_detail.ai = $ai ");
 	 *
-	 * //  Table OUTER JOIN
-	 * $record = QQL::Get(" t_user.ai <+> t_user_detail.ai = $ai ");
+	 * //  Table LEFT OUTER JOIN
+	 * $record = QQL::Get(" t_user.ai <+< t_user_detail.ai = $ai ");
 	 *
-	 * //  Table JOIN is always LEFT JOIN
-	 * $record = QQL::Get(" *, t_user_payment.ai as id <- t_user_payment.user + t_user.ai = $ai ");
+	 * //  Table RIGHT OUTER JOIN
+	 * $record = QQL::Get(" t_user.ai >+> t_user_detail.ai = $ai ");
+	 *
+	 * //  Table JOIN use as ":"
+	 * $record = QQL::Get(" u.ai:id, p.price:amount <- t_user_payment:p.user + t_user:u.ai = $ai ");
 	 *
 	 * //  Use "WHERE" ai = 1
 	 * //  SELECT * FROM t_user WHERE ai = 1
@@ -106,11 +109,11 @@ interface IF_QQL
 	 *
 	 * //  Use "WHERE" ai != 1
 	 * //  SELECT * FROM t_user WHERE ai != '1'
-	 * $records = QQL::Get(" t_user ", ['ai'=>'!= 1']);
+	 * $records = QQL::Get(" t_user ", ['ai != 1']);
 	 *
 	 * //  Use "WHERE" ai >= 1
 	 * //  SELECT * FROM t_user WHERE ai >= '1'
-	 * $records = QQL::Get(" t_user ", ['ai'=>'>= 1']);
+	 * $records = QQL::Get(" t_user ", ['ai >= 1']);
 	 *
 	 * //  Search Apple users
 	 * //  SELECT * FROM t_user WHERE sp = 'ios' OR pc = 'mac'
