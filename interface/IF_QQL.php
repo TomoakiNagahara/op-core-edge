@@ -132,6 +132,9 @@ interface IF_QQL
 	 * $records = QQL::Get(" t_user ", [], ['limit'=>10, 'page'=>0]);
 	 * //  SELECT * FROM t_user LIMIT 10 OFFSET 10
 	 * $records = QQL::Get(" t_user ", [], ['limit'=>10, 'page'=>1]);
+	 *
+	 * //  Option
+	 * $records = QQL::Get(' t_user ', 'timestamp > -1 month', 'group(region), limit(10), offset(0), page(1, 10), order(timestamp, desc)');
 	 * </pre>
 	 *
 	 * @created    2024-07-12
