@@ -58,7 +58,7 @@ function RootPath(string $meta='', string $path='', bool $check_directory_exists
 
 	//	Return meta root path.
 	if( $meta ){
-		return $root[$meta] ?? null;
+		return $root[$meta] ?? false;
 	};
 
 	//	Return root list.
