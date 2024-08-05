@@ -98,7 +98,7 @@ trait OP_OBJECT
 	 * </pre>
 	 *
 	 * @created   2022-10-04
-	 * @return    UNIT\Layout
+	 * @return    false|string
 	 */
 	static function Layout($value=null)
 	{
@@ -107,9 +107,6 @@ trait OP_OBJECT
 			require_once('function/Layout.php');
 			return Layout($value);
 		}
-
-		//	...
-		return Unit('Layout');
 	}
 
 	/** Notice
