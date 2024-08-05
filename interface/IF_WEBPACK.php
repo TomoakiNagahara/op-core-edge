@@ -51,4 +51,17 @@ interface IF_WEBPACK
 	 *  </pre>
 	 */
 	static public function Hash(string $extension) : string;
+
+	/** Register files or directories.
+	 *
+	 *  Need to automatically calculate file extension and current directory.
+	 *
+	 *  <pre>
+	 *  OP()->WebPack()->Register('foo.js', 'foo.css', './bar/', 'app:/bar/');
+	 *  </pre>
+	 *
+	 * @created    2024-08-05
+	 * @param      array      $paths
+	 */
+	static public function Register(array $paths);
 }
