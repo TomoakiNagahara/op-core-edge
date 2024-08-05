@@ -64,4 +64,14 @@ interface IF_WEBPACK
 	 * @param      array      $paths
 	 */
 	static public function Register(array $paths);
+
+	/** Output packed source code.
+	 *
+	 * <pre>
+	 * OP()->WebPack()->Output();
+	 * </pre>
+	 *
+	 * @created    2024-08-05
+	 */
+	static public function Output(string $extension);
 }
