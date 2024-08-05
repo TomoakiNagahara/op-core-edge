@@ -62,7 +62,7 @@ trait OP_OBJECT
 		return Unit('Router');
 	}
 
-	/** Template is Sandbox.
+	/** Template is the closure method.
 	 *
 	 * <pre>
 	 * //  Passed path is execute core Template function.
