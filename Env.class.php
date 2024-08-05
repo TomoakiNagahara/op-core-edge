@@ -348,6 +348,19 @@ class Env
 
 	/** Get/Set MIME
 	 *
+	 * <pre>
+	 * If you pass in a MIME or extension, it will automatically set the HTTP header.
+	 *
+	 * 1. Pass the MIME.
+	 * Env::MIME('text/plain');
+	 *
+	 * 2. Pass the extension.
+	 * Env::MIME('css');
+	 *
+	 * 3. To get the current MIME, leave the argument empty.
+	 * $mime = Env::MIME();
+	 * </pre>
+	 *
 	 * @param  string $mime
 	 * @return string $mime
 	 */
