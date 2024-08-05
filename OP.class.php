@@ -83,7 +83,19 @@ trait OP_OBJECT
 		}
 	}
 
-	/** Layout unit.
+	/** Get/Set layout settings.
+	 *
+	 * <pre>
+	 * 1. Stop the execution of the Layout.
+	 * OP()->Layout(false);
+	 *
+	 * 1. Set the name of the Layout to be output.
+	 * OP()->Layout('flexbox');
+	 *
+	 * 1. Returns false if the Layout execution has been stopped.
+	 *    If the Layout is execution, the Layout name is returned.
+	 * $layout_name = OP()->Layout();
+	 * </pre>
 	 *
 	 * @created   2022-10-04
 	 * @return    UNIT\Layout
