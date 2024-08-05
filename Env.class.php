@@ -230,7 +230,7 @@ class Env
 				}
 
 				//	...
-				D('Set(self::'.$label.') feature will deprecate. Set by asset:/config/admin.php file.');
+				Notice('Set(self::'.$label.') feature will deprecate. Set by asset:/config/admin.php file.');
 
 			return true;
 		}
