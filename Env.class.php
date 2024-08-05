@@ -387,9 +387,16 @@ class Env
 				//	...
 				$header = "Content-type: $mime";
 
+				/*
 				//	...
 				if( $charset = self::Charset()){
 					$header .= "; charset={$charset}";
+				}
+				*/
+				//	If MIME is text type.
+				if( 0 === strpos($mime, 'text') ){
+					//	Always UTF-8.
+					$header .= "; charset=utf-8";
 				}
 
 				//	...
