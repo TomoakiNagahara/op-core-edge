@@ -78,6 +78,7 @@ trait OP_OBJECT
 	 * </pre>
 	 *
 	 * @created   2022-10-04
+	 * @return    mixed
 	 */
 	static function Template(string $path='', array $args=[])
 	{
