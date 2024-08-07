@@ -262,6 +262,15 @@ trait OP_OBJECT
 
 	/** App
 	 *
+	 * <pre>
+	 * 1. Always an already instantiated object used.
+	 * OP()->Unit('App');
+	 *
+	 * 2. Return normalized the Unit by interface.
+	 * OP()->Unit()->App();
+	 * </pre>
+	 *
+	 * @deprecated 2024-08-07
 	 * @return \OP\UNIT\App
 	 */
 	static function & App()
