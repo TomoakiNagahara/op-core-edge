@@ -280,6 +280,15 @@ trait OP_OBJECT
 
 	/** WebPack
 	 *
+	 * <pre>
+	 * 1. Always an already instantiated object used.
+	 * OP()->Unit('WebPack');
+	 *
+	 * 2. Return normalized the Unit by interface.
+	 * OP()->Unit()->WebPack();
+	 * </pre>
+	 *
+	 * @deprecated 2024-08-07
 	 * @return IF_WEBPACK
 	 */
 	static function & WebPack() : IF_WEBPACK
