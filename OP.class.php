@@ -298,6 +298,15 @@ trait OP_OBJECT
 
 	/** Form unit already instantiated return.
 	 *
+	 * <pre>
+	 * 1. Always an already instantiated object used.
+	 * OP()->Unit('Form');
+	 *
+	 * 2. Return normalized the Unit by interface.
+	 * OP()->Unit()->Form();
+	 * </pre>
+	 *
+	 * @deprecated 2024-08-07
 	 * @created    2024-04-24
 	 * @return     IF_FORM
 	 */
