@@ -54,6 +54,15 @@ trait OP_OBJECT
 {
 	/** Router unit.
 	 *
+	 * <pre>
+	 * 1. Always an already instantiated object used.
+	 * OP()->Unit('Router');
+	 *
+	 * 2. Return normalized the Unit by interface.
+	 * OP()->Unit()->Router();
+	 * </pre>
+	 *
+	 * @deprecated 2024-08-07
 	 * @created   2022-09-30
 	 * @return    UNIT\Router
 	 */
