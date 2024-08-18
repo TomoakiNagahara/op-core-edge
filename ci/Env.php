@@ -162,12 +162,12 @@ $args   = null;
 $ci->Set('Request', $result, $args);
 
 //	Set - AdminIP
-$result =  true;
+$result = 'Notice: Set(self::_ADMIN_IP_) feature will deprecate. Set by asset:/config/admin.php file.';
 $args   = [Env::_ADMIN_IP_,'153.127.64.66'];
 $ci->Set('Set', $result, $args);
 
 //	Set - AdminMail
-$result =  true;
+$result = 'Notice: Set(self::_ADMIN_MAIL_) feature will deprecate. Set by asset:/config/admin.php file.';
 $args   = [Env::_ADMIN_MAIL_,'info@onepiece-framework.com'];
 $ci->Set('Set', $result, $args);
 
