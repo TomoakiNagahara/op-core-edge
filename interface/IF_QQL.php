@@ -10,11 +10,13 @@
 
 /** Declare strict
  *
+ * @created    2024-07-13
  */
 declare(strict_types=1);
 
 /** namespace
  *
+ * @created    2024-07-13
  */
 namespace OP;
 
