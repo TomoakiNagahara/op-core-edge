@@ -23,6 +23,12 @@ namespace OP;
  */
 interface IF_ROUTER
 {
+	/** Automatically
+	 *
+	 * @created    2024-06-12
+	 */
+	public function Auto();
+
 	/** Get route table.
 	 *
 	 * @created    2024-06-12
