@@ -22,13 +22,8 @@ namespace OP;
  * @param     string       $charset
  * @return    mixed        $var
  */
-function Encode($value, $charset=null)
+function Encode($value, $charset='utf-8')
 {
-	//	...
-	if(!$charset ){
-		$charset = Env::Charset();
-	}
-
 	//	...
 	switch( gettype($value) ){
 		case 'string':
