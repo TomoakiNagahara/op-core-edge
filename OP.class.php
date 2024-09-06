@@ -463,22 +463,6 @@ trait OP_FUNCTION
 		return $_unit;
 	}
 
-	/** Set / Get meta root path.
-	 *
-	 * <pre>
-	 * OP()->MetaPath()->Set('label', __DIR__)
-	 * </pre>
-	 *
-	 * @deprecated 2024-06-08 OP()->MetaPath()->Set('label', __DIR__)
-	 * @created    2022-10-10
-	 * @param      string     $meta_label
-	 * @return     string     $full_path
-	 */
-	static function MetaRoot(string $meta_label='', string $full_path='')
-	{
-		return self::_Function('RootPath', $meta_label, $full_path);
-	}
-
 	/** Parse URL
 	 *
 	 * @created    2022-10-23
