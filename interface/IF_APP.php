@@ -28,5 +28,5 @@ interface IF_APP
 	 *
 	 * @created    2024-07-09
 	 */
-	public function Content();
+	static public function Content();
 }
