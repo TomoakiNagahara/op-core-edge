@@ -52,7 +52,7 @@ $args   = ['etc'];
 $ci->Set('Get', $result, $args);
 
 //	Get - Not registered.
-$result = null;
+$result =  false;
 $args   = ['not'];
 $ci->Set('Get', $result, $args);
 
