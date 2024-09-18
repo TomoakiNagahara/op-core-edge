@@ -112,6 +112,9 @@ trait OP_OBJECT
 			require_once('function/Layout.php');
 			return Layout($value);
 		}
+
+		//	...
+		return Unit::Instantiated(__FUNCTION__);
 	}
 
 	/** Notice
