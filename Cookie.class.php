@@ -144,10 +144,18 @@ class Cookie
 		if( version_compare(PHP_VERSION, '7.3.0', '<') ){
 			//	Under 7.3.0
 			$path     = $option['path']     ?? ConvertURL('app:/');
-			$domain   = $option['domain']   ?? $_SERVER['SERVER_NAME'];
-			$secure   = $option['secure']   ?? false; // If TRUE, Sends the cookie to the server only for https.
-			$httponly = $option['httponly'] ?? false; // If TRUE, Cookies can not be referenced from JavaScript.
-			$io = setcookie($key, $val, $expire, $path, $domain, $secure, $httponly);
+			//	For CORS
+			if( $option['samesite'] ?? null ){
+				//	CORS is require "HTTPs".
+				$io = setcookie($key, $val, $expire, "{$path}; SameSite=None; Secure");
+			}else{
+				//	Not CORS
+				$domain   = $option['domain']   ?? $_SERVER['SERVER_NAME'];
+				$secure   = $option['secure']   ?? false; // If TRUE, Sends the cookie to the server only for https.
+				$httponly = $option['httponly'] ?? false; // If TRUE, Cookies can not be referenced from JavaScript.
+				//	...
+				$io = setcookie($key, $val, $expire, $path, $domain, $secure, $httponly);
+			}
 		}else{
 			//	Upper equal 7.3.0
 			//	expires, path, domain, secure, httponly, samesite
