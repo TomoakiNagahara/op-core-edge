@@ -68,6 +68,22 @@ class Cookie
 
 	/** Set cookie value.
 	 *
+	 * <pre>
+	 * ```php
+	 * // Set options.
+	 * $option = [
+	 *   'path'     => '',
+	 *   'domain'   => '',
+	 *   'secure'   => '',
+	 *   'httponly' => '',
+	 *   'samesite' => '', // None, Lax, Strict
+	 * ];
+	 *
+	 * // Set cookie.
+	 * OP()->Cookie('count', $count, '+365day', $option);
+	 * ```
+	 * </pre>
+	 *
 	 * @param  string         $key
 	 * @param  mixed          $val
 	 * @param  mixed          $expire 2020-12-31, 86400(60*60*24)
@@ -78,7 +94,7 @@ class Cookie
 	{
 		//	...
 		if( Env::isShell() ){
-			Notice('Cookie can not be used in the shell environment.');
+			Notice::Set('Cookie can not be used in the shell environment.');
 			return;
 		}
 
@@ -109,7 +125,7 @@ class Cookie
 		if( $expire === null ){
 			$expire = $time + (60*60*24*365*10);
 		}else
-		//	2020-01-01 --> 1577804400
+		//	Convert to UTC Unix timestamp from string: 2020-01-01 or +30days --> 1577804400
 		if(!is_numeric($expire) ){
 			$expire = strtotime($expire);
 		}else
@@ -119,19 +135,28 @@ class Cookie
 		}
 
 		//	...
-		$path     = $option['path']     ?? ConvertURL('app:/');
-		$domain   = $option['domain']   ?? $_SERVER['SERVER_NAME'];
-		$secure   = $option['secure']   ?? false; // If TRUE, Sends the cookie to the server only for https.
-		$httponly = $option['httponly'] ?? false; // If TRUE, Cookies can not be referenced from JavaScript.
-
-		//	...
 		$val = serialize($val);
 
 		//	...
 		$val = Encrypt::Enc($val);
 
+		//	https://www.php.net/manual/ja/function.setcookie.php
+		if( version_compare(PHP_VERSION, '7.3.0', '<') ){
+			//	Under 7.3.0
+			$path     = $option['path']     ?? ConvertURL('app:/');
+			$domain   = $option['domain']   ?? $_SERVER['SERVER_NAME'];
+			$secure   = $option['secure']   ?? false; // If TRUE, Sends the cookie to the server only for https.
+			$httponly = $option['httponly'] ?? false; // If TRUE, Cookies can not be referenced from JavaScript.
+			$io = setcookie($key, $val, $expire, $path, $domain, $secure, $httponly);
+		}else{
+			//	Upper equal 7.3.0
+			//	expires, path, domain, secure, httponly, samesite
+			$option['expires'] = $expire;
+			$io = setcookie($key, $val, $option);
+		}
+
 		//	...
-		if( $io = setcookie($key, $val, $expire, $path, $domain, $secure, $httponly) ){
+		if( $io ){
 			//	Successful.
 			$_COOKIE[$key] = $val;
 		}else{
