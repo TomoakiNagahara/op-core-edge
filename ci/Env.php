@@ -188,5 +188,10 @@ $result = '';
 $args   = null;
 $ci->Set('WebServer', $result, $args);
 
+//	Include sub directory files.
+foreach( glob(__DIR__.'/Env/*.php') as $path ){
+	require_once($path);
+}
+
 //	...
 return $ci->Get();
