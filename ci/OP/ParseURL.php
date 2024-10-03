@@ -18,9 +18,6 @@ declare(strict_types=1);
  */
 namespace OP;
 
-/* @var $ci UNIT\CI\CI_Config */
-$ci = OP::Unit('CI')::Config();
-
 //	ParseURL - Full
 $args   = 'https://username:password@localhost/foo/bar/index.html?foo=bar';
 $result = [
