@@ -36,7 +36,10 @@ class OP implements IF_OP
 		OP_FUNCTION::__callstatic insteadof OP_CORE;
 	}
 
-	//	...
+	/** OP_TEMPLATE
+	 *
+	 *  @created    2024-06-28
+	 */
 	use OP_TEMPLATE {
 		OP_TEMPLATE::Template insteadof OP_OBJECT;
 	}
@@ -80,6 +83,7 @@ trait OP_OBJECT
 	 * @created   2022-10-04
 	 * @return    mixed
 	 */
+	/*
 	static function Template(string $path='', array $args=[])
 	{
 		//	...
@@ -88,6 +92,7 @@ trait OP_OBJECT
 			return Template($path, $args);
 		}
 	}
+	*/
 
 	/** Get/Set layout settings.
 	 *
