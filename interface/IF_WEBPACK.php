@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_WEBPACK.php
+/** op-core:/interface/IF_WEBPACK.php
  *
  * @created    2023-01-22
  * @version    1.0
