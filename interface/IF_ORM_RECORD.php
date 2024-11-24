@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_ORM_RECORD.interface.php
+/** op-core:/interface/IF_ORM_RECORD.php
  *
  * @created   2018-06-29
  * @version   1.0
