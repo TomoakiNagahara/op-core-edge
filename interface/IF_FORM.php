@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_FORM.interface.php
+/** op-core:/interface/IF_FORM.php
  *
  * @created   2018-04-20
  * @version   1.0
