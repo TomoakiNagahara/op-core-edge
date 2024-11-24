@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_VALIDATE.php
+/** op-core:/interface/IF_VALIDATE.php
  *
  * @created    2024-06-12
  * @version    1.0
