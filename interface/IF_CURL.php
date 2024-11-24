@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_CURL.php
+/** op-core:/interface/IF_CURL.php
  *
  * @created    2024-06-22
  * @version    1.0
