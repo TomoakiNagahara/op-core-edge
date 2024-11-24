@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_DATABASE.interface.php
+/** op-core:/interface/IF_DATABASE.php
  *
  * @created   2018-04-20
  * @version   1.0
