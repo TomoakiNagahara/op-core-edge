@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_API.php
+/** op-core:/interface/IF_API.php
  *
  * @created    2024-02-09
  * @version    1.0
