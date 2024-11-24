@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_QQL.interface.php
+/** op-core:/interface/IF_QQL.php
  *
  * @created   2018-05-14
  * @version   1.0
