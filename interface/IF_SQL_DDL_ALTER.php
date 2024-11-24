@@ -1,5 +1,5 @@
 <?php
-/** op-core:/IF_SQL_DDL_ALTER.interface.php
+/** op-core:/interface/IF_SQL_DDL_ALTER.php
  *
  * @created   2019-01-08
  * @version   1.0
