@@ -146,6 +146,13 @@ class Config
 		if( empty(self::$_config[$name]) ){
 			//	...
 			$asset_root = RootPath('asset');
+
+			//	...
+			if( empty($asset_root) ){
+				return;
+			}
+
+			//	...
 			if( !file_exists( "{$asset_root}config/{$name}.php") and
 				!file_exists( "{$asset_root}layout/{$name}/config.php") and
 				!file_exists( "{$asset_root}unit/{$name}/config.php") ){
