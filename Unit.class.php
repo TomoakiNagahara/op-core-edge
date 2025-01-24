@@ -113,7 +113,7 @@ class Unit
 
 		//	...
 		if(!$asset_root = RootPath('asset') ){
-			throw new \Exception("The asset:/ is empty.");
+			throw new \Exception("Unit::Load({$name}): asset root is empty.");
 		}
 
 		//	...
