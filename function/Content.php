@@ -93,8 +93,11 @@ function Content(?string $end_point=null) : ?string
 
 /** If it is not called from anywhere, it will be output here.
  *
+ * @deprecated 2025-01-23
  * @created   2021-05-05
  */
+/**
 register_shutdown_function(function(){
 	Content();
 });
+*/
