@@ -63,7 +63,7 @@ interface IF_WEBPACK
 	 * @created    2024-08-05
 	 * @param      string|array $paths
 	 */
-	static public function Register(string|array $paths);
+	static public function Register($paths);
 
 	/** Output packed source code.
 	 *
