@@ -34,7 +34,7 @@ $ci->Set('Router', $result, $args);
 /* Moved to ci/OP/Template.php
 //	Template
 $args   = '';
-$result = null;
+$result = 'Notice: Template function can not specify empty string.';
 $ci->Set('Template', $result, $args);
 */
 

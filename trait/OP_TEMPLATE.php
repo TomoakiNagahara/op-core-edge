@@ -70,6 +70,12 @@ trait OP_TEMPLATE
 		//	Trim white space.
 		$file = trim($file);
 
+		//	Check if empty.
+		if( empty($file) ){
+			Notice::Set("Template function can not specify empty string.");
+			return;
+		}
+
 		//	Check if full path.
 		if( $file[0] === '/' ){
 			Notice::Set("Template function can not specify the full path from root. ($file)");
