@@ -19,7 +19,7 @@ declare(strict_types=1);
 namespace OP;
 
 /* @var $ci \OP\UNIT\CI\CI_Config */
-$ci = OP()->Unit()->CI()->Config();
+$ci = OP::Unit('CI')->Config();
 
 //	Include sub directory files.
 foreach( glob(__DIR__.'/OP/*.php') as $path ){
