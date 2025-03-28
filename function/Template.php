@@ -66,7 +66,7 @@ function Template(string $file, array $args=[])
 		//	Get current directory.
 		$save_directory = getcwd();
 
-		//	Chenge direcotry.
+		//	Change directory.
 		chdir(dirname($path));
 	}
 
@@ -105,7 +105,7 @@ function Template(string $file, array $args=[])
 
 	//	Check if directory changed.
 	if( $save_directory ?? null ){
-		//	Recovery save direcotry.
+		//	Recovery save directory.
 		chdir($save_directory);
 	}
 
