@@ -45,6 +45,14 @@ function Content(?string $end_point=null) : ?string
 		 *  OP()->Unit()->App()->Content();
 		 */
 		$app = OP()->Unit('App');
+
+		//	...
+		if(!$app ){
+			Notice::Set("App unit is null. Are you implement to OP_UNIT_MAPPER?");
+			return null;
+		}
+
+		//	...
 		if( method_exists($app, 'Content') ){
 			$app->Content();
 		} else {
