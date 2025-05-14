@@ -25,6 +25,11 @@ function GetExtension(string $file):string
 		$file = substr($file, 0, $pos);
 	}
 
+	//	Tail is slash.
+	if( '/' === $file[ strlen($file) - 1 ] ){
+		return false;
+	}
+
 	//	...
 	if(!$pos = strrpos($file, '.') ){
 		return false;
