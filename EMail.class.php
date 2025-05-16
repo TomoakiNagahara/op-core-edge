@@ -1,5 +1,5 @@
 <?php
-/** op-core:/EMail.class.php
+/**	op-core:/EMail.class.php
  *
  * @created   2015-04-08
  * @updated   2016-11-17
@@ -9,13 +9,13 @@
  * @copyright 2015 (C) Tomoaki Nagahara All right reserved.
  */
 
- /** namespace
+/**	namespace
  *
  * @created   2019-02-28
  */
 namespace OP;
 
-/** EMail
+/**	EMail
  *
  * <pre>
 	$mail = new EMail();
