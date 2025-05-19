@@ -20,6 +20,10 @@ namespace OP;
  */
 function GetExtension(string $file):string
 {
+	/*
+	return pathinfo($file, PATHINFO_EXTENSION);
+	*/
+
 	//	...
 	if( $pos  = strpos($file, '?') ){
 		$file = substr($file, 0, $pos);
@@ -30,6 +34,7 @@ function GetExtension(string $file):string
 		return false;
 	}
 
+	/*
 	//	...
 	if(!$pos = strrpos($file, '.') ){
 		return false;
@@ -37,4 +42,13 @@ function GetExtension(string $file):string
 
 	//	...
 	return substr($file, $pos+1);
+	*/
+
+	/* @var $match array */
+	if(!preg_match('/\.([a-z0-9]{2,5})$/i', $file, $match) ){
+		return false;
+	}
+
+	//	...
+	return $match[1];
 }
