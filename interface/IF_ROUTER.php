@@ -27,7 +27,9 @@ interface IF_ROUTER
 	 *
 	 * @created    2024-06-12
 	 */
+	/*
 	public function Auto();
+	*/
 
 	/** Get route table.
 	 *
