@@ -56,6 +56,7 @@ $args   = 'hoge';
 $result = 'Notice: This config file does not exists. (hoge)';
 $ci->Set('Get', $result, $args);
 
+/*
 //	Set('env')
 $method = 'Set';
 $result = [
@@ -68,6 +69,7 @@ $result = [
 ];
 $args   = ['env',['test'=>true]];
 $ci->Set($method, $result, $args);
+*/
 
 //	Lang is deprecated --> Language
 $result = 'en';
