@@ -149,98 +149,10 @@ trait OP_UNIT_MAPPER
 	/** CI
 	 *
 	 * @created    2024-11-24
-	 * @return     IF_QQL
+	 * @return     IF_CI
 	 */
 	static function & CI() : IF_CI
 	{
 		return self::_Map(__FUNCTION__);
-	}
-
-	/** Api
-	 *
-	 * @created    2024-06-30
-	 * @return     IF_API
-	 */
-	static function & Api() : IF_API
-	{
-		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
-		return self::Instantiated($name);
-	}
-
-	/** Router
-	 *
-	 * @created    2024-06-08
-	 * @return     IF_ROUTER
-	 */
-	static function & Router() : IF_ROUTER
-	{
-		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
-		return self::Instantiated($name);
-	}
-
-	/** Layout
-	 *
-	 * @created    2024-06-08
-	 * @return     IF_LAYOUT
-	 */
-	static function & Layout() : IF_LAYOUT
-	{
-		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
-		return self::Instantiated($name);
-	}
-
-	/** WebPack
-	 *
-	 * @created    2024-06-08
-	 * @return     IF_WEBPACK
-	 */
-	static function & WebPack() : IF_WEBPACK
-	{
-		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
-		return self::Instantiated($name);
-	}
-
-	/** Form
-	 *
-	 * @created    2024-06-08
-	 * @return     IF_FORM
-	 */
-	static function & Form() : IF_FORM
-	{
-		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
-		return self::Instantiated($name);
-	}
-
-	/** Validate
-	 *
-	 * @created    2024-06-08
-	 * @return     IF_VALIDATE
-	 */
-	static function & Validate() : IF_VALIDATE
-	{
-		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
-		return self::Instantiated($name);
-	}
-
-	/** Database
-	 *
-	 * @created    2024-06-08
-	 * @return     IF_DATABASE
-	 */
-	static function & Database() : IF_DATABASE
-	{
-		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
-		return self::Instantiated($name);
-	}
-
-	/** ORM
-	 *
-	 * @created    2024-06-08
-	 * @return     IF_ORM
-	 */
-	static function & ORM() : IF_ORM
-	{
-		$name = Config::Get('unit')[__FUNCTION__] ?? __FUNCTION__;
-		return self::Instantiated($name);
 	}
 }
