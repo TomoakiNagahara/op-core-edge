@@ -288,8 +288,17 @@ class Env
 				*/
 				//	If MIME is text type.
 				if( 0 === strpos($mime, 'text') ){
+					/*
 					//	Always UTF-8.
 					$header .= "; charset=utf-8";
+					*/
+
+					/* Called before initialization.
+					 * core:/Bootstrap.php #77 Env::Mime('text/html');
+					if( $charset = OP()->Config('html')['charset'] ?? null ){
+						$header .= "; charset={$charset}";
+					}
+					*/
 				}
 
 				//	...
