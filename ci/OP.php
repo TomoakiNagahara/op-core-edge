@@ -95,6 +95,7 @@ if( strpos($core_path, $real_path) === 0 ){
 }
 */
 
+/*
 //	MetaRoot
 $args   = 'op';
 $result = OP()->ConvertAlias( dirname(__DIR__) ) . '/';
@@ -104,6 +105,7 @@ $ci->Set('MetaRoot', $result, $args);
 $args   = 'core';
 $result = OP()->ConvertAlias( dirname(__DIR__) ) . '/';
 $ci->Set('MetaRoot', $result, $args);
+*/
 
 /* Moved to ci/OP/Template.php
 //	DebugBacktraceToString
