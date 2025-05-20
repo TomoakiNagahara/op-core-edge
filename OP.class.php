@@ -32,7 +32,7 @@ class OP implements IF_OP
 	 *
 	 */
 	use OP_CORE, OP_OBJECT, OP_FUNCTION, OP_ENV, OP_CI {
-        OP_FUNCTION::__call       insteadof OP_CORE;
+		OP_FUNCTION::__call       insteadof OP_CORE;
 		OP_FUNCTION::__callstatic insteadof OP_CORE;
 	}
 
