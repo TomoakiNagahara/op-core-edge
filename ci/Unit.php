@@ -24,9 +24,6 @@ $ci = OP()->Unit()->CI()->Config();
 //	...
 require(__DIR__.'/Unit_Mapper.php');
 
-//	...
-require(__DIR__.'/Unit_Mapper.php');
-
 //	Instantiate
 $args   = 'Dump';
 $result = 'OP\UNIT\Dump';
@@ -99,12 +96,6 @@ foreach( $unit as $class ){
 
 	$ci->Set($method, $result, $args);
 }
-
-//	...
-$method = 'Instantiated';
-$args   = 'App';
-$result = 'OP\UNIT\App';
-$ci->Set($method, $result, $args);
 
 //	...
 $method = 'Instantiated';
