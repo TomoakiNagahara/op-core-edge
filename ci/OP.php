@@ -29,9 +29,6 @@ foreach( glob(__DIR__.'/OP/*.php') as $path ){
 //	...
 require_once(__DIR__.'/QQL.php');
 
-//	...
-require(__DIR__.'/OP_ParseURL.php');
-
 //	Router
 $args   = null;
 $result = 'OP\UNIT\Router';
