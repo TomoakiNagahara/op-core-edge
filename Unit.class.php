@@ -122,13 +122,12 @@ class Unit
 
 		//	...
 		if(!file_exists($dir) ){
-			$meta_path = 'git:/asset/unit/' . strtolower($name);
-			throw new Exception("Does not install \"{$name}\" unit. ({$meta_path})");
+			throw new Exception("The `{$name}` unit is not installed.");
 		}
 
 		//	...
 		if(!file_exists($path) ){
-			throw new Exception("Does not exists index.php file. ($path)");
+			throw new Exception("The `index.php` file does not exist: $path");
 		};
 
 		//	...
