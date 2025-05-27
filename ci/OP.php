@@ -115,6 +115,21 @@ $result = 'core:/function/Template.php  98 - include()'."\n";
 $ci->Set('DebugBacktraceToString', $result, $args);
 */
 
+/*
+//	ParseURL
+$args   = '//localhost/index.html?1';
+$result = [
+	'scheme' =>  null,
+	'host'   => 'localhost',
+	'port'   =>  null,
+	'path'   => '/index.html',
+	'file'   => 'index.html',
+	'ext'    => 'html',
+	'query'  => '1',
+];
+$ci->Set('ParseURL', $result, $args);
+*/
+
 //	GetTemplate
 $args   = 'core:/testcase/email.txt';
 $result = 'email.txt';
