@@ -58,8 +58,8 @@ foreach( $units as $unit => $args ){
 	if( Unit::isInstalled($unit) ){
 		$result = "OP\UNIT\\{$unit}";
 	}else{
-		$name   = strtolower($unit);
-		$result = "Exception: Does not install \"{$unit}\" unit. (git:/asset/unit/{$name})";
+	//	$name   = strtolower($unit);
+		$result = "Exception: The `{$unit}` unit is not installed.";
 	}
 
 	//	...

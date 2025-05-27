@@ -91,7 +91,7 @@ foreach( $unit as $class ){
 	if( OP()->Unit()->isInstalled($class) ){
 		$result = "OP\UNIT\\{$class}";
 	}else{
-		$result = "Exception: Does not install \"{$class}\" unit. (git:/asset/unit/".strtolower($class).")";
+		$result = "Exception: The `{$class}` unit is not installed.";
 	}
 
 	$ci->Set($method, $result, $args);
