@@ -112,7 +112,10 @@ trait OP_TEMPLATE
 			//	Init variables.
 			$asset  = RootPath('asset');
 			$layout = Config::Get('layout')['name'] ?? null;
-			if( __NAMESPACE__ === 'OP\UNIT' ){
+			//	Get namespace.
+		//	$namespace = __NAMESPACE__; // This value is the OP_TEMPLATE's namespace.
+			$namespace = __CLASS__;
+			if( strpos($namespace, 'OP\\UNIT')  === 0 ){
 				$unit = explode('\\', self::class)[2];
 			}
 
