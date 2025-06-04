@@ -147,7 +147,7 @@ trait OP_TEMPLATE
 			if(!$path ){
 				$path = $file;
 			}
-			Notice::Set("This file is not located in the template directory. ($path)");
+			Notice::Set("This file is not located in the template directory: `$path`");
 			return;
 		}
 

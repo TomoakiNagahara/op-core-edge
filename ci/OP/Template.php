@@ -23,7 +23,7 @@ namespace OP;
 //	Template - not exists error
 $root_core = RootPath('core');
 $args   = 'core:/ci/OP/not_exist.txt';
-$result = "Notice: This file is not located in the template directory. ({$root_core}ci/OP/not_exist.txt)";
+$result = "Notice: This file is not located in the template directory: `{$root_core}ci/OP/not_exist.txt`";
 $ci->Set('Template', $result, $args);
 
 //	Template - Display plain test string
