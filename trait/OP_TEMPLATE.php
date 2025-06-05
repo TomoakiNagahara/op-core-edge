@@ -117,6 +117,7 @@ trait OP_TEMPLATE
 			$namespace = __CLASS__;
 			if( strpos($namespace, 'OP\\UNIT')  === 0 ){
 				$unit = explode('\\', self::class)[2];
+				$unit = strtolower($unit);
 			}
 
 			//	Search order.
@@ -147,6 +148,7 @@ trait OP_TEMPLATE
 			if(!$path ){
 				$path = $file;
 			}
+			D('Searching the following directories:', $dirs ?? []);
 			Notice::Set("This file is not located in the template directory: `$path`");
 			return;
 		}
