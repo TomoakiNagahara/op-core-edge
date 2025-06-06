@@ -67,6 +67,12 @@ trait OP_TEMPLATE
 		//	...
 		$result = null;
 
+		//	...
+		if( empty($file) ){
+			Notice::Set("An empty string was passed: `{$file}`");
+			return;
+		}
+
 		//	Trim white space.
 		$file = trim($file);
 
