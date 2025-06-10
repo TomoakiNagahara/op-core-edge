@@ -1,20 +1,20 @@
 <?php
-/** op-core:/Autoloader.class.php
+/**	op-core:/Autoloader.class.php
  *
- * @created   2014-11-29  Perhaps did not yet a single file.
- * @updated   2016-06-09  Separate from singe file.
+ * @created   2014-11-29  Perhaps the file hadn't been separated yet.
+ * @updated   2016-06-09  Separated into a single file
  * @version   2.0
  * @package   op-core
  * @author    Tomoaki Nagahara <tomoaki.nagahara@gmail.com>
  * @copyright Tomoaki Nagahara All right reserved.
  */
 
-/** Register autoloder.
+/**	Register autoloader.
  *
- * @created   2014-11-29  Autoloader was not spl yet.
- * @updated   2016-06-09  Autoloader is change to spl and class.
- * @updated   2019-02-20  It is no longer a class. Load process is changed to extremely simple.
- * @updated   2019-06-13  Corresponds to UNIT loading.
+ * @created   2014-11-29  The autoloader did not support SPL.
+ * @updated   2016-06-09  The autoloader has been changed to SPL and class-based.
+ * @updated   2019-02-20  It is no longer implemented as a class. The loading process has been changed to something extremely simple.
+ * @updated   2019-06-13  The autoloader now supports UNIT loading.
  * @version   3.0
  * @package   op-core
  * @author    Tomoaki Nagahara <tomoaki.nagahara@gmail.com>
