@@ -46,5 +46,11 @@ $args   = null;
 $result = false;
 $ci->Set('Has', $result, $args);
 
+//	Notice
+$method = 'Notice';
+$args   =  null;
+$result =  null;
+$ci->Set($method, $result, $args);
+
 //	...
 return $ci->Get();

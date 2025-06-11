@@ -29,6 +29,7 @@ class Notice
 	 *
 	 */
 	use OP_CORE, OP_CI;
+	use OP_ERROR;
 
 	/** Get session by reference.
 	 *
