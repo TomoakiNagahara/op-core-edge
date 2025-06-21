@@ -151,25 +151,3 @@ function Attribute(string $attr)
 	//	...
 	return Encode($result);
 }
-
-/** Output secure JSON.
- *
- * @param	 array	 $json
- * @param	 string	 $attr
- */
-function Json($json, $attr)
-{
-	//	HTML Decode
-	/* Decode is convert to &amp; --> &
-	$json = Decode($json);
-	*/
-
-	//	Convert to json.
-	$json = json_encode($json);
-
-	//	Encode XSS. (Not escape quote)
-	$json = htmlentities($json, ENT_NOQUOTES, 'utf-8');
-
-	//	...
-	Html($json, 'div.'.$attr, false);
-}
