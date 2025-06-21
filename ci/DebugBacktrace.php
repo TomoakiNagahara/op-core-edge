@@ -32,7 +32,7 @@ $backtrace  = [
 ];
 $backtraces[] = $backtrace;
 $args   = [$backtraces];
-$result = 'core:/ci/DebugBacktrace.php  27 - OP\UNIT\CI->Auto("CI",0,1,true,false,null,0.1,-1,OP\OP)'."\n";
+$result = 'git:asset/core/ci/DebugBacktrace.php  27 - OP\UNIT\CI->Auto("CI",0,1,true,false,null,0.1,-1,OP\OP)'."\n";
 $ci->Set('Auto', $result, $args);
 
 //  Numerator
@@ -58,7 +58,7 @@ $ci->Set($method, $result, $args);
 //	...
 $method = '_file_path_padding';
 $args   = __FILE__;
-$result = 'core:/ci/DebugBacktrace.php';
+$result = 'git:asset/core/ci/DebugBacktrace.php';
 $ci->Set($method, $result, $args);
 
 //	...
