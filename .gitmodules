@@ -10,3 +10,6 @@
 [submodule "class"]
 	path = class
 	url = https://github.com/onepiece-framework/op-core-class.git
+[submodule "includes"]
+	path = includes
+	url = https://github.com/onepiece-framework/op-core-include.git
