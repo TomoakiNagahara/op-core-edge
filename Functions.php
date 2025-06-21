@@ -43,6 +43,9 @@ require(__DIR__.'/function/Content.php');
 require(__DIR__.'/function/Charset.php');
 */
 require(__DIR__.'/function/CompressPath.php');
+require_once(__DIR__.'/function/Html.php');
+require_once(__DIR__.'/function/Attribute.php');
+require_once(__DIR__.'/function/Json.php');
 
 /** To hash
  *
