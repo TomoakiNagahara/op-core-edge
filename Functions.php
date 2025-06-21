@@ -29,6 +29,7 @@ require(__DIR__.'/function/Args.php');
 require(__DIR__.'/function/Load.php');
 require(__DIR__.'/function/Unit.php');
 require(__DIR__.'/function/Encode.php');
+require(__DIR__.'/function/Decode.php');
 require(__DIR__.'/function/Notice.php');
 require(__DIR__.'/function/Layout.php');
 require(__DIR__.'/function/RootPath.php');
