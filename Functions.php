@@ -43,47 +43,6 @@ require(__DIR__.'/function/Charset.php');
 */
 require(__DIR__.'/function/CompressPath.php');
 
-/** Decode can decode nested array transparent.
- *
- * @param  mixed  $value
- * @param  string $charset
- * @return string $var
- */
-function Decode($value, $charset='utf-8')
-{
-	/*
-	//	...
-	if(!$charset ){
-		$charset = Env::Charset();
-	}
-	*/
-
-	//	...
-	switch( gettype($value) ){
-		//	...
-		case 'string':
-			$value = html_entity_decode($value, ENT_QUOTES, $charset);
-			break;
-
-		//	...
-		case 'array':
-			$result = [];
-			foreach( $value as $key => $val ){
-				$key = is_string($key) ? Decode($key, $charset): $key;
-				$val = Decode($val, $charset);
-				$result[$key] = $val;
-			}
-			$value = $result;
-			break;
-
-		//	...
-		default:
-	}
-
-	//	...
-	return $value;
-}
-
 /** To hash
  *
  * This function is convert to fixed length unique string from long or short strings.
