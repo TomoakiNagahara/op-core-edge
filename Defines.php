@@ -51,3 +51,11 @@ define('_OP_DEVELOPER_IP_', 'DEVELOPER_IP', false);
  * @var       string
  */
 define('_OP_DEVELOPER_MAIL_', 'DEVELOPER_MAIL', false);
+
+/**	Set core:/
+ *
+ * @var string
+ */
+define('_ROOT_CORE_' , __DIR__.'/');
+define('_ROOT_ASSET_', realpath(_ROOT_CORE_.'/../').'/');
+define('_ROOT_GIT_'  , realpath(_ROOT_ASSET_.'/../').'/');
