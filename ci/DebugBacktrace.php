@@ -28,11 +28,11 @@ $backtrace  = [
 	'class' => 'OP\UNIT\CI',
 	'type'  => '->',
 	'function' => 'Auto',
-	'args'  => ['CI', 0, 1, true, false, null, 0.1, -1, OP()],
+	'args'  => ['CI', 0, 1, true, false, null, 0.1, -1, OP(), '<h1>test'],
 ];
 $backtraces[] = $backtrace;
 $args   = [$backtraces];
-$result = 'git:asset/core/ci/DebugBacktrace.php  27 - OP\UNIT\CI->Auto("CI",0,1,true,false,null,0.1,-1,OP\OP)'."\n";
+$result = 'git:asset/core/ci/DebugBacktrace.php  27 - OP\UNIT\CI->Auto("CI",0,1,true,false,null,0.1,-1,OP\OP,"&lt;h1&gt;test")'."\n";
 $ci->Set('Auto', $result, $args);
 
 //  Numerator
