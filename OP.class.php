@@ -43,4 +43,12 @@ class OP implements IF_OP
 	use OP_TEMPLATE {
 		OP_TEMPLATE::Template insteadof OP_OBJECT;
 	}
+
+	/**	OP_ONEPIECE
+	 *
+	 * Connected to op-core-8:/OP.class.php
+	 *
+	 * @created    2025-06-22
+	 */
+	use OP_ONEPIECE;
 }
