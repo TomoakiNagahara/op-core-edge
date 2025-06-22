@@ -13,3 +13,6 @@
 [submodule "includes"]
 	path = includes
 	url = https://github.com/onepiece-framework/op-core-include.git
+[submodule "cis"]
+	path = cis
+	url = https://github.com/TomoakiNagahara/op-core-ci.git
