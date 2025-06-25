@@ -19,11 +19,6 @@ declare(strict_types=1);
  */
 namespace OP;
 
-/** use
- *
- */
-use function OP\Encode;
-
 /**
  * Env
  *
@@ -346,7 +341,7 @@ class Env
 			*/
 
 			//	...
-			$_request = Encode($_request);
+			$_request = \OP\Encode($_request);
 		}
 
 		//	Under 2024
