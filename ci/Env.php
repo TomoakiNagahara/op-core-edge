@@ -174,7 +174,7 @@ $args   = [Env::_ADMIN_MAIL_,'info@onepiece-framework.com'];
 $ci->Set('Set', $result, $args);
 
 //	AdminIP
-$result = '153.127.64.66';
+$result = Config::Get('admin')[Env::_ADMIN_IP_];
 $args   = null;
 $ci->Set('AdminIP', $result, $args);
 
