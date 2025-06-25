@@ -149,45 +149,6 @@ class Env
 		return ( basename($_SERVER['SCRIPT_NAME']) === 'ci.php' ) ? true: false;
 	}
 
-
-	/** Set environment value.
-	 *
-	 * @deprecated 2023-04-12  Config::Get()
-	 * @param string $key
-	 * @param mixed  $var
-	 */
-	static function Set($key, $var)
-	{
-		//	...
-		switch( $key ){
-			case self::_ADMIN_IP_:
-			case self::_ADMIN_MAIL_:
-
-				/* Not work
-				self::$_env[$key] = $var;
-				*/
-
-				//	...
-				Config::Set('admin',[$key => $var]);
-
-				//	...
-				if( $key === self::_ADMIN_IP_ ){
-					$label = '_ADMIN_IP_';
-				}
-				if( $key === self::_ADMIN_MAIL_ ){
-					$label = '_ADMIN_MAIL_';
-				}
-
-				//	...
-				Notice('Set(self::'.$label.') feature will deprecate. Set by asset:/config/admin.php file.');
-
-			return true;
-		}
-
-		//	...
-		return Config::Set($key, $var);
-	}
-
 	/** Get/Set MIME
 	 *
 	 * <pre>
