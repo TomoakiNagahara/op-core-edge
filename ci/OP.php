@@ -48,7 +48,7 @@ $ci->Set('Layout', $result, $args);
 
 //	Notice
 $args   = null;
-$result = 'OP\Notice';
+$result = 'OP\Error';
 $ci->Set('Notice', $result, $args);
 
 //	MetaPath
