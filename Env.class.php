@@ -150,28 +150,6 @@ class Env
 	}
 
 
-	/** Get environment value.
-	 *
-	 * @deprecated 2023-04-12  Config::Get()
-	 * @param  string $key
-	 * @return mixed  $var
-	 */
-	static function Get($key)
-	{
-		//	...
-		switch( $key ){
-			case _OP_APP_ID_:
-				return self::AppID();
-
-			case self::_ADMIN_IP_:
-			case self::_ADMIN_MAIL_:
-				return self::$_env[$key];
-		}
-
-		//	...
-		return Config::Get($key);
-	}
-
 	/** Set environment value.
 	 *
 	 * @deprecated 2023-04-12  Config::Get()
