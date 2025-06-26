@@ -151,6 +151,6 @@ trait OP_FUNCTION
 	 */
 	static function ParseURL(string $url)
 	{
-		return include(__DIR__.'/include/ParseURL.php');
+		return include(_ROOT_CORE_.'/include/ParseURL.php');
 	}
 }
