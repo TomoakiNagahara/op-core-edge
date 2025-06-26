@@ -97,19 +97,19 @@ trait OP_OBJECT
 	 * @param      string     $message
 	 * @return     \OP\Notice
 	 */
-	static function Notice($message=null)
+	static function & Notice($message=null)
 	{
 		//	...
 		static $_notice;
 
 		//	...
 		if( $message ){
-			return Notice::Set($message);
+			Error::Set($message);
 		}
 
 		//	...
 		if(!$_notice ){
-			$_notice = new Notice();
+			$_notice = new Error();
 		}
 
 		//	...
