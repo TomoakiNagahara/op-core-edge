@@ -16,3 +16,6 @@
 [submodule "cis"]
 	path = cis
 	url = https://github.com/TomoakiNagahara/op-core-ci.git
+[submodule "testcases"]
+	path = testcases
+	url = https://github.com/TomoakiNagahara/op-core-testcase.git
