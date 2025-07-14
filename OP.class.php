@@ -51,4 +51,10 @@ class OP implements IF_OP
 	 * @created    2025-06-22
 	 */
 	use OP_ONEPIECE;
+
+	/**	OP_DEPRECATE
+	 *
+	 * @created    2025-07-14
+	 */
+	use OP_DEPRECATE;
 }
