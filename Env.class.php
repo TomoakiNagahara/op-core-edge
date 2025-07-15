@@ -229,7 +229,7 @@ class Env
 		}
 
 		//	...
-		return self::$_env['mime'] ?? null;
+		return self::$_env['mime'] ?? '';
 	}
 
 	/** Get/Set frozen unix time.
