@@ -56,6 +56,7 @@ class Env
 	 *
 	 * @return boolean
 	 */
+	/*
 	static function isAdmin()
 	{
 		//	Keep calced value.
@@ -69,11 +70,13 @@ class Env
 		//	Return already calced static value.
 		return $_is_admin;
 	}
+	*/
 
 	/** Is localhost
 	 *
 	 * @return boolean
 	 */
+	/*
 	static function isLocalhost()
 	{
 		//	Keep calced value.
@@ -87,29 +90,32 @@ class Env
 		//	Return already calced static value.
 		return $_is_localhost;
 	}
+	*/
 
 	/** Is Http(s) protocol.
 	 *
 	 * @return boolean
 	 */
+	/*
 	static function isHttp():bool
 	{
-		/*
-		return isset($_SERVER['REDIRECT_STATUS']);
-		*/
+	//	return isset($_SERVER['REDIRECT_STATUS']);
 
 		//	...
 		return isset($_SERVER['SERVER_NAME']);
 	}
+	*/
 
 	/** Is secure HTTPs protocol.
 	 *
 	 * @return boolean
 	 */
+	/*
 	static function isHTTPs():bool
 	{
 		return isset($_SERVER['HTTPS']);
 	}
+	*/
 
 	/** Is Shell
 	 *
@@ -140,10 +146,12 @@ class Env
 	 * @created    2022-11-11
 	 * @return     boolean
 	 */
+	/*
 	static function isCI() : bool
 	{
 		return ( basename($_SERVER['SCRIPT_NAME']) === 'ci.php' ) ? true: false;
 	}
+	*/
 
 	/** Get/Set MIME
 	 *
