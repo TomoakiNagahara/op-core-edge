@@ -74,4 +74,4 @@ require_once(__DIR__.'/include/json.php');
 /** Set default MIME
  *
  */
-Env::Mime( Env::isShell() ? 'text/plain': 'text/html' );
+Env::Mime( Env::isShell() ? '': 'text/html' );
