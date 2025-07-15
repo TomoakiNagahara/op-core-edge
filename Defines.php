@@ -59,3 +59,6 @@ define('_OP_DEVELOPER_MAIL_', 'DEVELOPER_MAIL', false);
 define('_ROOT_CORE_' , __DIR__.'/');
 define('_ROOT_ASSET_', realpath(_ROOT_CORE_.'/../').'/');
 define('_ROOT_GIT_'  , realpath(_ROOT_ASSET_.'/../').'/');
+/*
+require_once(__DIR__.'/includes/Define.php');
+*/
