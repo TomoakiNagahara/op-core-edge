@@ -57,4 +57,12 @@ class OP implements IF_OP
 	 * @created    2025-07-14
 	 */
 	use OP_DEPRECATE;
+
+	/**	This constant is copy from Env.
+	 *
+	 * @var string
+	 */
+	const _ADMIN_IP_	 = _OP_DEVELOPER_IP_;
+	const _ADMIN_MAIL_	 = _OP_DEVELOPER_MAIL_;
+	const _ADMIN_FROM_	 = 'mail-from';
 }
